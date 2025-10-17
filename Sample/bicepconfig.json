@@ -1,0 +1,10 @@
+{
+	"experimentalFeaturesEnabled": {
+		"localDeploy": true
+	},
+	"extensions": {
+		// "sayhello": "br:<link to ACR>:<version>" // ACR
+		// Point to the packaged extension folder (created by `bicep publish-extension`)
+		"sayhello": "../bin/bicep-ext-say-hello"
+	}
+}

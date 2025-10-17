@@ -1,0 +1,4 @@
+bin
+src/bin
+.DS_Store
+obj
